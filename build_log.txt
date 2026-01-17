@@ -1,0 +1,5 @@
+
+> camonk-interview@0.0.0 build
+> tsc -b && vite build
+
+src/components/BlogDetail.tsx(5,24): error TS6133: 'Loader2' is declared but its value is never read.
